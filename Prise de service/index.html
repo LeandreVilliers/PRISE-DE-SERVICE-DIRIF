@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>DIRIF - Prise de Service</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🚧 DIRIF</h1>
+    <p>Direction Interdépartementale des Routes d'Île-de-France</p>
+</header>
+
+<div class="container">
+
+<section class="card">
+<h2>👷 Prise de service</h2>
+
+<input id="nom" placeholder="Nom Prénom">
+<input id="matricule" placeholder="Matricule">
+
+<button onclick="prendreService()">Prendre son service</button>
+<button class="stop" onclick="finService()">Fin de service</button>
+
+<p id="message"></p>
+
+</section>
+
+
+<section class="card">
+
+<h2>📋 Historique des services</h2>
+
+<table>
+<thead>
+<tr>
+<th>Agent</th>
+<th>Matricule</th>
+<th>Début</th>
+<th>Fin</th>
+</tr>
+</thead>
+
+<tbody id="historique">
+
+</tbody>
+
+</table>
+
+</section>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
